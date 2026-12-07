@@ -1,0 +1,10 @@
+# Python dependencies for the primary simulation and plotting workflow.
+# acados_template must be installed separately from a built acados checkout.
+numpy
+scipy
+matplotlib
+casadi
+pyquaternion
+scikit-learn
+joblib
+tqdm
